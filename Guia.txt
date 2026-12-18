@@ -1,0 +1,131 @@
+ISTMO GT    /    HORIZONTE ABIERTO
+Edición Mundial    •    Juego web para una persona o en línea    •    Español
+
+JUGAR EN iPAD, TELÉFONO O PC
+
+https://istmo-gt-pacifico-7204.rea-de-traba-0332.chatgpt.site/
+
+En iPad abre la dirección en Safari. Puedes usar Compartir y Añadir a
+pantalla de inicio. En computadora también puedes extraer el ZIP y abrir
+Istmo-GT.html en Chrome, Firefox, Safari o Edge. Los modos individuales
+funcionan sin conexión. El tráiler y Mundial necesitan internet.
+
+MUNDIAL
+
+1. Entra a Mundial y toca Pacífico, Sierra o Cañón.
+2. Para invitar, toca la flecha a la derecha de la sala. Comparte esa
+   dirección con tus amigos. Cada piloto debe entrar en la misma sala.
+3. Cruza los tres anillos al volante y en el orden indicado. Una ronda
+   dura tres minutos. Si llegas con la carrera empezada, puedes seguir
+   conduciendo hasta el siguiente inicio. Los pilotos no se chocan entre sí.
+4. Toca el nombre de la sala o pulsa B para ver los puestos o invitar.
+   La pausa detiene tu auto. El reloj compartido continúa. Con Salir
+   de la sala vuelves al menú. Puedes volver a entrar si hay espacio.
+
+En línea se asigna un dorsal temporal. La sala recibe las coordenadas
+ficticias, el auto, el estado del piloto y los controles alcanzados.
+Las plazas sin actualizaciones caducan a los 17 segundos. Los datos
+caducados se sustituyen al reutilizar la plaza. La posición de los demás
+pilotos es aproximada y su vehículo aparece con un modelo simplificado.
+Si tu navegador bloquea conexiones desde un archivo local, usa el enlace.
+El modo Ahorro está pensado para equipos con gráficos integrados.
+
+MODO INDIVIDUAL
+
+En el menú, Mundo libre inicia una ruta. Historias abre tres campañas, cada una
+con cinco misiones. Puedes empezar por cualquiera. Cada capítulo superado se
+guarda en el navegador si el almacenamiento local está permitido. Vuelve a
+Historias para continuar o repetir capítulos. Las tres historias tienen final.
+
+GUARDAR Y CARGAR
+
+En Mundo libre, toca Pausa, luego Guardar y elige uno de los tres espacios.
+La partida conserva el paisaje, el clima, el auto con sus modificaciones,
+la posición del vehículo, la distancia, el marcador y los destinos descubiertos.
+En el inicio, usa Cargar o el icono del reloj. Volverás al volante y detenido.
+
+Las partidas son locales. El sitio y el HTML descargado tienen almacenamiento
+independiente. Al cambiar de navegador, perfil o ubicación del archivo, o al
+borrar datos de navegación, las partidas podrían dejar de estar disponibles.
+El modo privado puede impedir el guardado.
+
+EN LA ISLA
+
+• Toca el minimapa y elige un lugar para ver la ruta azul. Los cruces,
+  estacionamientos y caminos se pueden recorrer en ambos sentidos.
+• Activa Crucero para sostener la velocidad. A menos de 20 km/h se fija
+  a 60 km/h. Ajusta con + y −. Tú te encargas del volante. El sistema puede
+  reducir la marcha por tráfico. Freno, embrague y freno de mano lo cancelan.
+• Detente a menos de 3 km/h y toca Bajar. Mueve el mando, arrastra el paisaje
+  para mirar y cambia la cámara para alternar primera y tercera persona.
+  Acércate a menos de 3,85 m y toca Subir. Si te pierdes, usa Pausa y Volver al auto.
+• Si sales de la carretera, prueba Pausa y Volver al asfalto. En la fuga
+  este rescate cuesta tres segundos. En las misiones con zona marcada,
+  sigue el GPS y busca el anillo que cambia a verde al entrar.
+• En Pausa encontrarás el modo foto. La foto se genera sin los mandos.
+  Puedes cambiar cámara y zoom. En iPad mantén pulsada la foto para guardarla.
+• Desafíos da acceso a Autopista, Contrarreloj, Rebases, la cuesta del 8 %,
+  el cuarto de milla y la fuga. Bajar del auto está disponible en Mundo libre
+  y en las misiones de exploración. Las pruebas cronometradas de pista tienen
+  su propio recorrido y se juegan al volante.
+
+MANDOS TÁCTILES
+
+Gira con el volante de la izquierda. Si prefieres flechas, entra a Controles.
+Mantén el acelerador de la derecha con otro dedo. Desliza el dedo en un pedal
+para modularlo. Puedes usar a la vez nitro, dirección y acelerador.
+Con caja manual, mantén el embrague y toca la marcha en la palanca. Suelta
+el embrague poco a poco con algo de gas. La caja automática funciona desde
+la primera partida. Para retroceder, frena por completo y toca R. Toca D para salir.
+
+TECLADO
+
+W / S o ↑ / ↓     Acelerar y frenar. A pie, avanzar y retroceder
+A / D o ← / →     Girar
+Mayús              Nitro por encima de 15 km/h o correr a pie
+Espacio            Freno de mano
+R / I              Reversa y encendido
+X / 1–6 / 0        Embrague, cambios y neutral
+Q / E              Bajar o subir marcha
+F / V              Bajar o subir al auto y rescate
+K / − / +          Crucero y velocidad objetivo
+C / M              Cámara y sonido
+N / L              Mapa y selección de paisaje
+T / G              Taller y ajustes
+B / Esc            Modos y pausa
+H / U              Vista limpia y pantalla completa, si se admite
+
+El teclado oculta los pedales al conducir. Toca el paisaje para recuperarlos.
+Al conducir en tercera persona, arrastra para mirar alrededor del auto.
+
+RADIO
+
+Activa el sonido y abre Ajustes para elegir Costa FM, Neón o Vértice. Cada
+estación genera su música durante el juego. La radio viene apagada de fábrica.
+
+GARAJE Y PREMIOS
+
+Nueve autos están disponibles desde el principio. En el garaje puedes elegir
+otro modelo y en Taller puedes ajustar su aspecto y rendimiento. Cambiar de
+auto recupera los valores de fábrica del nuevo modelo. Usa una partida guardada
+para conservar una preparación. Cada historia da un auto al completar la quinta
+misión.
+
+La última frecuencia     Luciérnaga
+Neón de medianoche       Raijin X
+Polvo en la frontera     Cénit 1000
+
+GRÁFICOS
+
+Las opciones de resolución son Ahorro, Auto, Alta y 4K. La última alcanza
+3840 × 2160 o 2160 × 3840 para pantallas 16:9 o 9:16. En otros formatos conserva
+la proporción de la pantalla. Si el juego va lento, prueba Ahorro y tráfico normal.
+Los shaders de posprocesado usan WebGL 2 si está disponible. En modo compatible
+se mantiene la representación con Canvas. Esta edición no integra NVIDIA DLSS.
+
+
+La isla ficticia comparte las carreteras en los cinco paisajes. Las vistas
+de autos calculadas con Blender se combinan con geometría dinámica.
+
+Créditos de desarrollo · ChatGPT como asistente de programación y diseño.
+Licencias de fuentes e iconos incluidas en cliente/dist/assets.
